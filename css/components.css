@@ -1,0 +1,301 @@
+/* Allgemeiner Inhaltsbereich */
+
+.main {
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 800px;
+    background-color: #EAF2F8;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.main h1 {
+    margin-bottom: 30px;
+}
+
+.weiter-button {
+    display: inline-block;
+    background-color: #3B82A0;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.weiter-button:hover {
+    background-color: #243B53;
+}
+
+/* Formulare und Formularbuttons */
+
+.fields {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    font-size: 20px;
+}
+
+.fields input {
+    width: 600px;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.fields textarea {
+    width: 600px !important;
+    height: 250px !important;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.fields button {
+    background-color: #3B82A0;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.fields button:hover {
+    background-color: #243B53;
+}
+
+button.speichern {
+    background-color: #3B82A0;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.speichern:hover {
+    background-color: #243B53;
+}
+
+/* Fehlermeldungen */
+
+.error {
+    color: #b91c1c;
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 10px auto 25px;
+    width: 600px;
+}
+
+/* Allgemeine Links */
+
+.main a.zurueck-link {
+    font-weight: bold;
+    font-size: 16px;
+    color: #3B82A0;
+    text-decoration: none;
+}
+
+.main a.zurueck-link:hover {
+    color: #3B82A0;
+    text-decoration: underline;
+}
+
+/* Forumsübersicht */
+
+.forum-kopf {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.neues-thema {
+    display: inline-block;
+    background-color: #3B82A0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.neues-thema:hover {
+    background-color: #243B53;
+}
+
+/* Themen und Themenaktionen */
+
+.thema {
+    background-color: white;
+    border: 1px solid #DCE6ED;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.thema h2 {
+    color: #243B53;
+    margin-top: 0;
+}
+
+.thema h2 a,
+.thema h2 a:visited {
+    color: #243B53;
+}
+
+.thema p {
+    color: #334155;
+    line-height: 1.5;
+}
+
+.thema .ersteller {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.main > .ersteller {
+    margin-bottom: 10px;
+}
+
+.thema-aktionen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.thema-bearbeiten,
+.thema-loeschen {
+    background-color: #243B53;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.thema-bearbeiten:hover,
+.thema-loeschen:hover {
+    background-color: #3B82A0;
+}
+
+/* Antworten und Antwortaktionen */
+
+.main > h2 {
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.antwort-aktionen {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.main a.antwort-bearbeiten {
+    color: #3B82A0;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.main a.antwort-bearbeiten:hover {
+    color: #3B82A0;
+    text-decoration: underline;
+}
+
+button.antwort-loeschen {
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    color: #3B82A0;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+button.antwort-loeschen:hover {
+    background: transparent;
+    color: #243B53;
+    text-decoration: underline;
+}
+
+/* Benutzerverwaltung */
+
+.benutzer-tabelle {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.benutzer-tabelle th {
+    background-color: #243B53;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.benutzer-tabelle td {
+    padding: 15px;
+    border-bottom: 1px solid #DCE6ED;
+    color: #334155;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.benutzer-tabelle tr:nth-child(even) {
+    background-color: #EAF2F8;
+}
+
+.benutzer-tabelle tr:hover {
+    background-color: #DCE6ED;
+}
+
+button.rolle-aendern {
+    background-color: #3B82A0;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.rolle-aendern:hover {
+    background-color: #243B53;
+}
+
+
+
+

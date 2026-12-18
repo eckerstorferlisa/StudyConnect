@@ -1,0 +1,121 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Kopfbereich */
+
+.logo {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+header {
+    background-color: #234568;
+    color: white;
+    font-size: 15px;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display:flex;
+    align-items: center;
+    gap: 50px;
+    font-size: 20px;
+}
+
+.nav-benutzer {
+    display:flex;
+    gap: 15px;
+    font-size: 15px;
+}
+
+/* Willkommen bei StudyConnect */
+
+.willkommen {
+margin: 0 auto;
+margin-top: 50px;
+padding: 30px;
+width: 90%;
+height: 220px;
+background-color:#EAF2F8;
+text-align: center;
+border-radius: 8px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.willkommen-aktionen {
+    display:flex;
+    justify-content: center;
+}
+
+.willkommen-hinweis {
+   margin: 40px;
+   padding: 30px;
+   background-color: #234568;
+   color: white;
+   text-decoration: none;
+}
+
+#anmelden,
+#registrieren {
+   margin: 40px;
+   padding: 30px;
+   background-color: #234568;
+   color: white;
+   text-decoration: none;
+   width: 200px;
+}
+
+/* Was bietet das Forum? */
+
+.was-bietet-das-forum {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #243B53;
+    margin-top: 120px;
+    margin-bottom: 15px;
+}
+
+footer {
+    margin: 0 auto;
+    padding: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.fragen,
+.wissen,
+.diskutieren {
+    border: 1px solid #243B53;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    padding: 20px;
+}
+
+/* Normale Links */
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Links, die bereits angeklickt wurden */
+
+a:visited {
+    color: white;
+}
