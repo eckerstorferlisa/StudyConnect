@@ -41,7 +41,7 @@ Die mitgelieferte Datenbank enthält fiktive Benutzerkonten, Diskussionsthemen u
 
 | Benutzerrolle | E-Mail-Adresse | Passwort |
 | --- | --- | --- |
-| Nutzer | lisa@example.com | lisa |
+| Nutzer | leonie@example.com | leonie |
 | Moderator | moderator@example.com | moderator |
 | Administrator | admin@example.com | administrator |
 
